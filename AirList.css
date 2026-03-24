@@ -1,0 +1,85 @@
+body {
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+}
+.image-slider {
+    position: relative; /* not fixed */
+    margin-top: 0;
+    width: 100%;
+    height: 80px; /* thin strip */
+    overflow: hidden;
+    background-color: #f0f0f0; /* fallback color */
+}
+
+/* Slider wrapper for continuous movement */
+.image-slider .image-slider {
+    display: flex;
+    width: max-content;
+    height: 100%;
+    animation: slide-right-to-left 30s linear infinite;
+}
+
+/* Each image */
+.image-slider img {
+    height: 100%;
+    width: auto;
+    object-fit: cover;
+}
+
+/* Continuous sliding animation */
+@keyframes slide-right-to-left {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+.listings-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.listing-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #c6c6c6;
+    padding: 15px;
+    border-radius: 12px;
+    border-bottom: 1px solid #333;
+    max-width: 1200px;
+}
+
+.listing-info {
+    width: 70%;
+}
+
+.listing-title {
+    font-size: 1.1rem;
+    line-height: 1.3;
+    margin: 0;
+    font-weight: 600;
+}
+
+.listing-host {
+    font-size: 0.9rem;
+    margin-top: 5px;
+    opacity: 0.6;
+}
+
+.listing-img img {
+    width: 110px;
+    height: 90px;
+    border-radius: 10px;
+    object-fit: cover;
+    background: #333;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}

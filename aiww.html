@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airbnb Home</title>
+    <link rel="stylesheet" href="AirHome.css">
+</head>
+<script>
+window.addEventListener("scroll", function () {
+    const header = document.querySelector(".header");
+
+    if (window.scrollY > 50) {
+        header.classList.add("shrink");
+    } else {
+        header.classList.remove("shrink");
+    }
+});
+</script>
+
+<body>
+
+<header class="header">
+    <div class="header-container">
+
+<a href="h_airbnblogo.jfif" class="logo">
+            <img src="h_airbnblogo.jfif" alt="Airbnb Logo" class="airbnb-logo">
+            airbnb
+        </a>
+
+        <nav class="nav-links">
+           <button class="nav-button" onclick="showContent(1)"><strong>Home</strong></button>
+            <button class="nav-button" onclick="showContent(2)"><strong>Services</strong></button>
+            <button class="nav-button" onclick="showContent(3)"><strong>Cars</strong></button>
+            <a class="navt" href="AirHost.html" id="host-link">Become a host</a>
+        </nav>
+
+        <a href="AirProfile.html" style="text-decoration: none;">
+            <div class="profile-pic">Edi</div>
+        </a>
+    </div>
+
+    <div class="search-bar">
+        <div class="search1">
+            <a href="AirList.html">
+                <strong>WHERE</strong>
+                <p >Search destination</p>
+            </a>
+            
+        </div>
+
+        <div class="search1">
+            <a href="AirList.html">
+                <strong>WHEN</strong>
+                <p>Add dates</p>
+            </a>
+        </div>
+
+        <div class="search1">
+            <a href="AirList.html">
+                <strong>WHO</strong>
+                <p>Add guests</p>
+            </a>
+        </div>
+    </div>
+</header>
+<section class="image-slider">
+    <div class="image-slider">
+    <img src="house6.webp.jpg" alt=""><img src="car2.webp" alt=""><img src="house5.webp" alt=""><img src="house6.jpg" alt="">
+    <img src="house3.webp" alt=""><img src="car1.webp" alt=""><img src="house1.jpg" alt=""><img src="house2.webp" alt="">
+    <img src="house5.webp" alt=""><img src="house6.jpg" alt=""><img src="house3.webp" alt=""> <img src="house4.jfif" alt="">
+    <img src="service.jpg" alt=""><img src="car9.webp" alt=""><img src="car1.webp" alt=""><img src="car3.webp" alt="">
+    <img src="house1.jpg" alt=""><img src="car2.webp" alt=""><img src="house5.webp" alt=""><img src="house6.jpg" alt="">
+    <img src="house3.webp" alt=""><img src="car1.webp" alt=""><img src="house1.jpg" alt=""><img src="house2.webp" alt="">
+    <img src="house5.webp" alt=""><img src="house6.jpg" alt=""><img src="house3.webp" alt=""> <img src="house4.jfif" alt="">
+    <img src="service.jpg" alt=""><img src="car9.webp" alt=""><img src="car1.webp" alt=""><img src="car3.webp" alt="">
+      <img src="C:\Users\Biftu\Downloads\house6.webp.jpg" alt="">
+</div>
+</section>
+<section id="homes" class="content-box">
+    <h3>Featured Listings</h3>
+
+    <div class="listing-container">
+
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house6.webp" alt="Cozy Apartment"></a>
+            <div class="listing-info">
+                <h4>Rori</h4>
+                <h3 style="color: rgb(58, 163, 163);">Hawassa</h3>
+                <p>Found in Hawassa</p>
+                <p>Cozy and spacious apartment near the lake</p>
+                <p>$80/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house1.jpg" alt="Beachside Villa"></a>
+            <div class="listing-info">
+                <h4>Addis Ababa</h4>
+                <h3 style="color: rgb(58, 163, 163);">Skylight</h3>
+                <p>Located on the coast</p>
+                <p>Beautiful views and great amenities</p>
+                <p>$150/night</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house2.webp" alt="Beachside Villa"></a>
+            <div class="listing-info">
+                <h4>Hawassa</h4>
+                <h3 style="color: rgb(58, 163, 163);">Lewi Hotel</h3>
+                <p>Located on the coast</p>
+                <p>Beautiful views and great amenities</p>
+                <p>$150/night</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house4.jfif" alt="Beachside Villa"></a>
+            <div class="listing-info">
+                <h4>Beachside Villa</h4>
+                <h3 style="color: rgb(58, 163, 163);">Addis Ababa</h3>
+                <p>Located on the coast</p>
+                <p>Beautiful views and great amenities</p>
+                <p>$150/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house5.webp" alt="Mountain Cabin"></a>           
+            <div class="listing-info">
+                <h4>Yirgalem</h4>
+                <h3 style="color: rgb(58, 163, 163);">Sidama</h3>
+                <p>Located in the mountains</p>
+                <p>Perfect for nature lovers</p>
+                <p>$120/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house6.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>Mekelle</h4>
+                <h3 style="color: rgb(58, 163, 163);">Allula hotel</h3>
+                <p>Chic urban living</p>
+                <p>Close to downtown attractions</p>
+                <p>$-1000/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house7.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>Ghion hotel</h4>
+                <h3 style="color: rgb(58, 163, 163);">Bahirdar</h3>
+                <p>Stylish and modern</p>
+                <p>Perfect for short stays</p>
+                <p>$-100/night</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+                <a href="https://www.google.com/maps?q=Hawassa,+Ethiopia" target="_blank">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12690.658365201845!2d39.9660846!3d7.0653368!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164f29205ef4a1c9%3A0x2359a9c7be1bb26d!2sHawassa%2C%20Ethiopia!5e0!3m2!1sen!2s!4v1672676747212!5m2!1sen!2s" 
+                width="300" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </a>
+                <h4>Google Maps</h4>
+                <p>You can find here!</p>
+        </div>
+        
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house8.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>Adama hotel</h4>
+                <h3 style="color: rgb(58, 163, 163);">Oromia</h3>
+                <p>Spacious and bright</p>
+                <p>Ideal for families</p>
+                <p>$00/night</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="cars" class="content-box" style="display: none;">
+    <h3>Featured Listings</h3>
+
+    <div class="listing-container">
+
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car1.webp" alt="Kozy Apartment"></a>
+            <div class="listing-info">
+                <h4>BYD 00 Model</h4>
+                <p>Comfortable ride for long trips</p>
+                <p>Fuel-efficient and reliable</p>
+                <p>$80/day</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car2.webp" alt="Cozy Apartment"></a>
+            <div class="listing-info">
+                <h4>Corolla</h4>
+                <p>Perfect for city driving</p>
+                <p>Easy to park and maneuver</p>
+                <p>$80/day</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car3.webp" alt="Cozy Apartment"></a>
+            <div class="listing-info">
+                <h4>Suzuki zxc</h4>
+                <p>Compact and efficient</p>
+                <p>Great for daily commutes</p>
+                <p>$80/day</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car4.webp" alt="car like man"></a>
+            <div class="listing-info">
+                <h4>Lamberginhi Model</h4>
+                <p>Luxury features included</p>
+                <p>Perfect for special occasions</p>
+                <p>$150/day</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car5.webp" alt="Black car"></a>            
+            <div class="listing-info">
+                <h4>Merchedis</h4>
+                <p>Stylish and comfortable</p>
+                <p>Ideal for road trips</p>
+                <p>$120/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car6.webp" alt="Car 6 behaviour"></a>
+            <div class="listing-info">
+                <h4>Toyota</h4>
+                <p>Reliable and spacious</p>
+                <p>Perfect family vehicle</p>
+                <p>$-1000/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car7.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>Corolla Modell</h4>
+                <p>Compact and efficient</p>
+                <p>Great for daily use</p>
+                <p>$-100/night</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car9.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>Corolla Modell</h4>
+                <p>Compact and efficient</p>
+                <p>Great for daily use</p>
+                <p>$-100/night</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car8.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>BYD Model 2</h4>
+                <p>Eco-friendly options available</p>
+                <p>Modern design with great features</p>
+                <p>$00/night</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="content-box" style="display: none;">
+    <h3>Featured Listings</h3>
+
+    <div class="listing-container">
+
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house9.webp"></a>
+            <div class="listing-info">
+                <h4>Hu Apartment</h4>
+                <p>Found in Hawassa</p>
+                <p>Stylish and modern interior</p>
+                <p>$80/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house11.webp" alt="Beachside Villa"></a>
+            <div class="listing-info">
+                <h4>Beachside Villa</h4>
+                <p>Beautiful coastal property</p>
+                <p>Perfect for family getaways</p>
+                <p>$150/night</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house10.webp" alt="Beachside Villa"></a>
+            <div class="listing-info">
+                <h4>Beachside Villa</h4>
+                <p>Beautiful coastal property</p>
+                <p>Perfect for family getaways</p>
+                <p>$150/night</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house6.webp" alt="Beachside Villa"></a>
+            <div class="listing-info">
+                <h4>Beachside Villa</h4>
+                <p>Beautiful coastal property</p>
+                <p>Perfect for family getaways</p>
+                <p>$150/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car9.webp" alt="Mountain Cabin"> </a>           
+            <div class="listing-info">
+                <h4>Lamberguini car</h4>
+                <p>Fast and luxurious</p>
+                <p>Ideal for special occasions</p>
+                <p>$120/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car8.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>Suzuki Model II</h4>
+                <p>Reliable and affordable</p>
+                <p>Great for city driving</p>
+                <p>$-1000/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirPropertyc.html"><img src="car2.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>BYD Model</h4>
+                <p>Stylish and compact</p>
+                <p>Perfect for small families</p>
+                <p>$-100/night</p>
+            </div>
+        </div>
+
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="house5.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>Block 2</h4>
+                <p>Modern and spacious</p>
+                <p>Great for long stays</p>
+                <p>$00/night</p>
+            </div>
+        </div>
+        <div class="zoom_in listing-box">
+            <a href="AirProperty.html"><img src="car1.webp" alt="Urban Loft"></a>
+            <div class="listing-info">
+                <h4>Block 2</h4>
+                <p>Modern and spacious</p>
+                <p>Great for long stays</p>
+                <p>$00/night</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+
+<footer class="footer">
+    &copy; 2025 Hawassa University IS Students, Section 1, Group 8 | All rights reserved
+</footer>
+
+</body>
+
+
+<script>
+function showContent(num) {
+
+    if(num===1){
+    document.getElementById("homes").style.display = "block";
+    document.getElementById("cars").style.display = "none";
+    document.getElementById("services").style.display = "none";
+    }
+
+    else if(num===2){
+    document.getElementById("homes").style.display = "none";
+    document.getElementById("cars").style.display = "none";
+    document.getElementById("services").style.display = "block";
+    }
+
+    else if(num===3){
+    document.getElementById("homes").style.display = "none";
+    document.getElementById("services").style.display = "none";
+    document.getElementById("cars").style.display = "block";
+    }
+}
+</script>
+</html>

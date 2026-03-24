@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Host</title>
+    <link rel="stylesheet" href="AirHost.css">
+    <link rel="stylesheet" href="AirhostForm.css">
+</head>
+<body>
+    
+<section class="image-slider">
+    <div class="image-slider">
+    <img src="house1.jpg" alt=""><img src="car2.webp" alt=""><img src="house5.webp" alt=""><img src="house6.jpg" alt="">
+    <img src="house3.webp" alt=""><img src="car1.webp" alt=""><img src="house1.jpg" alt=""><img src="house2.webp" alt="">
+    <img src="house5.webp" alt=""><img src="house6.jpg" alt=""><img src="house3.webp" alt=""> <img src="house4.jfif" alt="">
+    <img src="service.jpg" alt=""><img src="car9.webp" alt=""><img src="car1.webp" alt=""><img src="car3.webp" alt="">
+    <img src="house1.jpg" alt=""><img src="car2.webp" alt=""><img src="house5.webp" alt=""><img src="house6.jpg" alt="">
+    <img src="house3.webp" alt=""><img src="car1.webp" alt=""><img src="house1.jpg" alt=""><img src="house2.webp" alt="">
+    <img src="house5.webp" alt=""><img src="house6.jpg" alt=""><img src="house3.webp" alt=""> <img src="house4.jfif" alt="">
+    <img src="service.jpg" alt=""><img src="car9.webp" alt=""><img src="car1.webp" alt=""><img src="car3.webp" alt="">
+      
+    </div>
+</section>
+    <header class="header">
+        <h1>Become a Host</h1>
+        <p>Share your home, offer your services, or rent out your car and earn money.</p>
+    </header>
+
+    <section class="host-options">
+
+        <div class="option-card">
+            <img src="house7.webp">
+            <h2>Homes</h2>
+            <p>List a house, apartment, or room for guests.</p>
+
+            <div class="btn">
+            <a class="openhorm">Start Hosting Home</a>
+        </div>
+        </div>
+
+        <div class="option-card">
+            <img src="service.jpg" alt="Services Hosting">
+            <h2>Services</h2>
+            <p>Offer travel experiences, tours, cooking, or any skill-based service.</p>
+            <div class="btn">
+            <a class="opensorm">Start Hosting Service</a>
+           </div>
+        </div>
+
+        <div class="option-card">
+            <img src="car9.webp" alt="Car Hosting">
+            <h2>Cars</h2>
+            <p>Rent out your car safely and earn extra income.</p>
+            <div class="btn">
+            <a class="opencorm">Start Hosting Car</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container-display" id="pophorm">
+    <div class="container">
+    <header class="topbar">
+      <h1>Create your listing</h1>
+      <p class="subtitle">Tell guests what makes your place special.</p>
+    </header>
+
+    <form id="hostForm" class="form-card" action="#" method="post" enctype="multipart/form-data" novalidate>
+      <section class="form-grid">
+        <label class="form-group">
+          <span class="label">Host name</span>
+          <input type="text" name="host_name" placeholder="Your full name" required />
+        </label>
+
+        <label class="form-group">
+          <span class="label">Property title</span>
+          <input type="text" name="title" placeholder="Cozy studio near the city center" required />
+        </label>
+
+        <label class="form-group wide">
+          <span class="label">Description</span>
+          <textarea name="description" rows="5" placeholder="Describe your property, highlights, nearby attractions..." required></textarea>
+        </label>
+
+        <label class="form-group">
+          <span class="label">Property type</span>
+          <select name="property_type" required>
+            <option value="">Select type</option>
+            <option>Apartment</option>
+            <option>House</option>
+            <option>Studio</option>
+            <option>Guest suite</option>
+            <option>Other</option>
+          </select>
+        </label>
+
+        <label class="form-group">
+          <span class="label">Guests</span>
+          <input type="number" name="guests" min="1" max="16" value="2" required />
+        </label>
+
+        <label class="form-group">
+          <span class="label">Bedrooms</span>
+          <input type="number" name="bedrooms" min="0" max="10" value="1" />
+        </label>
+
+        <label class="form-group">
+          <span class="label">Bathrooms</span>
+          <input type="number" name="bathrooms" min="0" max="10" value="1" />
+        </label>
+
+        <label class="form-group">
+          <span class="label">Price per night (USD)</span>
+          <input type="number" name="price" min="0" step="0.01" placeholder="e.g. 45.00" required />
+        </label>
+
+        <label class="form-group wide">
+          <span class="label">Address</span>
+          <input type="text" name="address" placeholder="Street address" />
+        </label>
+
+        <label class="form-group">
+          <span class="label">City</span>
+          <input type="text" name="city" placeholder="City" />
+        </label>
+
+        <label class="form-group">
+          <span class="label">Country</span>
+          <input type="text" name="country" placeholder="Country" />
+        </label>
+
+        <fieldset class="form-group amenities wide">
+          <legend class="label">Amenities</legend>
+          <label><input type="checkbox" name="amenities" value="wifi" /> Wi-Fi</label>
+          <label><input type="checkbox" name="amenities" value="kitchen" /> Kitchen</label>
+          <label><input type="checkbox" name="amenities" value="parking" /> Free parking</label>
+          <label><input type="checkbox" name="amenities" value="ac" /> Air conditioning</label>
+          <label><input type="checkbox" name="amenities" value="washer" /> Washer</label>
+        </fieldset>
+
+        <label class="form-group wide">
+          <span class="label">Photos</span>
+          <input type="file" name="photos" accept="image/*" multiple max="5" />
+          <small class="hint">Add clear photos of rooms — up to 10 files.</small>
+        </label>
+
+        <label class="form-group">
+          <span class="label">Available from</span>
+          <input type="date" name="available_from" />
+        </label>
+
+        <label class="form-group">
+          <span class="label">Available to</span>
+          <input type="date" name="available_to" />
+        </label>
+
+        <label class="form-group wide">
+          <span class="label">House rules</span>
+          <textarea name="rules" rows="3" placeholder="e.g. No smoking, no parties"></textarea>
+        </label>
+      </section>
+
+      <div class="form-actions">
+        <button type="reset" class="btn btn-ghost">Reset</button>
+        <button type="submit" class="btn btn-primary">Publish listing</button>
+      </div>
+      <button class="btn btn-ghost" class="closehorm">cancel</button>
+    </form>
+
+    <footer class="footer">
+      <small>&copy; 2025 Hawassa University IS Students, Section 1, Group 8 | All rights reserved.</small>
+    </footer>
+    </div>
+    </main>
+
+<main class="container-display" id="popsorm">
+  <div class="container">
+        <header class="topbar">
+            <h1>Host Your Service</h1>
+            <p class="subtitle">Offer your services and connect with customers.</p>
+        </header>
+
+        <form class="form-card" action="#" method="post" enctype="multipart/form-data">
+
+            <section class="form-grid">
+
+                <label class="form-group">
+                    <span class="label">Service Name</span>
+                    <input type="text" name="service_name" placeholder="e.g. Cleaning, Tutoring, Plumbing" required>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Provider Name</span>
+                    <input type="text" name="provider_name" placeholder="Your full name" required>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Category</span>
+                    <select name="category" required>
+                        <option value="">Select Category</option>
+                        <option>Home Services</option>
+                        <option>Education & Tutoring</option>
+                        <option>Health & Wellness</option>
+                        <option>Events & Entertainment</option>
+                        <option>Other</option>
+                    </select>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Price (USD)</span>
+                    <input type="number" name="price" min="1" step="0.01" required>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Duration (hours)</span>
+                    <input type="number" name="duration" min="0.5" step="0.5" required>
+                </label>
+
+                <label class="form-group wide">
+                    <span class="label">Service Description</span>
+                    <textarea name="description" rows="4" placeholder="Describe your service, what you provide, and any details..." required></textarea>
+                </label>
+
+                <fieldset class="form-group amenities wide">
+                    <legend class="label">Additional Features</legend>
+                    <label><input type="checkbox" name="features" value="Online" text-de > Online Available</label>
+                    <label><input type="checkbox" name="features" value="In-person"> In-person Service</label>
+                    <label><input type="checkbox" name="features" value="Flexible Hours"> Flexible Hours</label>
+                    <label><input type="checkbox" name="features" value="Certified"> Certified</label>
+                </fieldset>
+
+                <label class="form-group wide">
+                    <span class="label">Service Images</span>
+                    <input type="file" name="photos" accept="image/*" multiple>
+                    <small class="hint">Upload clear images related to your service (optional).</small>
+                </label>
+
+                <label class="form-group">
+                    <span>Available From</span>
+                    <input type="date" name="available_from">
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Available To</span>
+                    <input type="date" name="available_to">
+                </label>
+
+            </section>
+
+            <div class="form-actions">
+                <button type="reset" class="btn btn-ghost">Reset</button>
+                <button type="submit" class="btn btn-primary">Publish Service</button>
+            </div>
+              <button class="btn btn-ghost" class="closesorm">cancel</button>
+        </form>
+
+        <footer class="footer">
+            <small>&copy; 2025 Hawassa University IS Students, Section 1, Group 8 | All rights reserved.</small>
+        </footer>
+    </div>
+</main>
+
+
+
+    <div class="container-display" id="popcorm">
+        <div class="container">
+        <header class="topbar">
+            <h1>Host Your Car</h1>
+            <p class="subtitle">List your vehicle and start earning from renters.</p>
+        </header>
+
+        <form class="form-card" action="#" method="post" enctype="multipart/form-data">
+
+            <section class="form-grid">
+
+                <label class="form-group">
+                    <span class="label">Car Brand</span>
+                    <input type="text" name="brand" placeholder="Toyota, Honda, BMW..." required>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Car Model</span>
+                    <input type="text" name="model" placeholder="Corolla, Civic, X5..." required>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Year</span>
+                    <input type="number" name="year" min="1990" max="2030" required>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Number Plate</span>
+                    <input type="text" name="plate" placeholder="ABC-1234" required>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Transmission</span>
+                    <select name="transmission" required>
+                        <option value="">Select</option>
+                        <option>Automatic</option>
+                        <option>Manual</option>
+                    </select>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Fuel Type</span>
+                    <select name="fuel" required>
+                        <option value="">Select</option>
+                        <option>Petrol</option>
+                        <option>Diesel</option>
+                        <option>Hybrid</option>
+                        <option>Electric</option>
+                    </select>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Daily Price (USD)</span>
+                    <input type="number" name="price" min="1" step="0.01" required>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Seats</span>
+                    <input type="number" name="seats" min="1" max="10" required>
+                </label>
+
+                <label class="form-group wide">
+                    <span class="label">Car Description</span>
+                    <textarea name="description" rows="4" placeholder="Describe the car condition, features, comfort..." required></textarea>
+                </label>
+
+                <fieldset class="form-group amenities wide">
+                    <legend class="label">Features</legend>
+                    <label><input type="checkbox" name="features" value="AC"> Air Conditioning</label>
+                    <label><input type="checkbox" name="features" value="Bluetooth"> Bluetooth</label>
+                    <label><input type="checkbox" name="features" value="USB"> USB Port</label>
+                    <label><input type="checkbox" name="features" value="Camera"> Rear Camera</label>
+                    <label><input type="checkbox" name="features" value="GPS"> Built-in GPS</label>
+                </fieldset>
+
+                <label class="form-group wide">
+                    <span class="label">Car Photos</span>
+                    <input type="file" name="photos" accept="image/*" multiple>
+                    <small class="hint">Upload up to 8 clear images of the car.</small>
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Available From</span>
+                    <input type="date" name="available_from">
+                </label>
+
+                <label class="form-group">
+                    <span class="label">Available To</span>
+                    <input type="date" name="available_to">
+                </label>
+
+            </section>
+
+            <div class="form-actions">
+                <button type="reset" class="btn btn-ghost">Reset</button>
+                <button type="submit" class="btn btn-primary" >Publish Car</button> 
+            </div>
+            
+            <button class="btn btn-ghost" class="closecorm">cancel</button>
+        </form>
+
+        <footer class="footer">
+            <small>&copy; 2025 Hawassa University IS Students, Section 1, Group 8 | All rights reserved.</small>
+        </footer>
+    </div>
+</div>
+
+<!-- Success Message Container -->
+<div id="successMessage" style="display: none; color: rgb(7, 15, 7); text-align: center; font-size: larger;">
+    You have successfully hosted!
+</div>
+
+</body>
+<script>
+  // Function to handle the success message display
+  function showSuccessMessage() {
+      document.getElementById("successMessage").style.display = "block";
+  }
+
+  // Hosting form submission handling
+  document.getElementById("hostForm").onsubmit = (event) => {
+      event.preventDefault(); // Prevent default form submission
+      showSuccessMessage(); // Display the success message
+      document.getElementById("pophorm").classList.remove("show"); // Close the form
+  };
+
+  // Home form handling
+  document.querySelector(".openhorm").onclick = () => {
+      document.getElementById("successMessage").style.display = "none"; // Hide any existing success message
+      document.getElementById("pophorm").classList.add("show");
+
+      // Attach submission event to the host form
+      document.getElementById("hostForm").onsubmit = (event) => {
+          event.preventDefault(); // Prevent default form submission
+          showSuccessMessage(); // Display the success message
+          document.getElementById("pophorm").classList.remove("show"); // Close the form
+      };
+  };
+
+   // Service form handling
+  document.querySelector(".opensorm").onclick = () => {
+      document.getElementById("successMessage").style.display = "none"; // Hide any existing success message
+      document.getElementById("popsorm").classList.add("show");
+
+      // Attach submission event to the service form
+      document.getElementById("popsorm").onsubmit = (event) => {
+          event.preventDefault();
+          showSuccessMessage(); // Display the success message
+          document.getElementById("popsorm").classList.remove("show");
+      };
+  };
+
+  // Car form handling
+  document.querySelector(".opencorm").onclick = () => {
+      document.getElementById("successMessage").style.display = "none"; // Hide any existing success message
+      document.getElementById("popcorm").classList.add("show");
+
+      // Attach submission event to the car form
+      document.getElementById("popcorm").onsubmit = (event) => {
+          event.preventDefault();
+          showSuccessMessage(); // Display the success message
+          document.getElementById("popcorm").classList.remove("show");
+      };
+  };
+</script>
+
+</html>
+
